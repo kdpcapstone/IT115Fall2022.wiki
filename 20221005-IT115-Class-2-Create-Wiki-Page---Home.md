@@ -7,5 +7,6 @@ This is the Home Page for our Wiki.
 * Eyob: The Evolution Of Linux: [https://github.com/kdpcapstone/IT115Fall2022/20221005 IT115 Class 2 Create Wiki Page   The-Evolution-Of-Linux](https://github.com/kdpcapstone/IT115Fall2022/wiki/20221005-IT115-Class-2-Create-Wiki-Page---The-Evolution-Of-Linux)
 
 
-* Karen: The Difference between High-Level and Low-Level Languages : https://github.com/kdpcapstone/IT115Fall2022/20221005 IT115 Class 2 Create Wiki Page   The-Difference-Between-High-Level-and-Low-Level-Code-Languages
+* Karen: The Difference between High-Level and Low-Level Languages : [https://github.com/kdpcapstone/IT115Fall2022/20221005 IT115 Class 2 Create Wiki Page   The-Difference-Between-High-Level-and-Low-Level-Code-Languages](https://github.com/kdpcapstone/IT115Fall2022/wiki/20221005-IT115-Class-2-Create-Wiki-Page---The-Evolution-Of-Linux)
+
 * Ryan: The Evolution of Windows : https://github.com/kdpcapstone/IT115Fall2022/20221005 IT115 Class 2 Create Wiki Page   The-Evolution-of-Windows
