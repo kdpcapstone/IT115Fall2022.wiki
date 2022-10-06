@@ -1,4 +1,4 @@
-# The Difference between High-Level and Low-Level Languages
+The Difference between High-Level and Low-Level Languages
 
 
 A high-level language is one that is user-oriented in that it has been designed to make it straightforward for a programmer to convert an algorithm into program code. 
