@@ -2,7 +2,7 @@ This is the Home Page for our Wiki.
 
 * Alya: Machine Learning (ML) : [Machine Learning](https://github.com/kdpcapstone/IT115Fall2022/wiki/20221005-IT115-Class-2-Create-Wiki-Page---Machine-Learning(ML))
 
-* Damion: Ways Our Online Data Can Be Compromised, And How To Minimize The Damage : 
+* Damion: Ways Our Online Data Can Be Compromised, And How To Minimize The Damage : https://github.com/kdpcapstone/IT115Fall2022/wiki/20221005-IT115-Class-2-Create-Wiki-Page---Ways-Our-Online-Data-Can-Be-Compromised,-And-How-To-Minimize-The-Damage
 
 * Eyob: The Evolution Of Linux: [The Evolution of Linux](https://github.com/kdpcapstone/IT115Fall2022/wiki/20221005-IT115-Class-2-Create-Wiki-Page---The-Evolution-Of-Linux)
 
